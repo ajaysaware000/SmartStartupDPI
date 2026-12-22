@@ -33,22 +33,6 @@ AI-Enabled State Startup & Incubator Digital Public Infrastructure (DPI) focused
 | **Connect & Tracker** | Track mentor and investor connections, meetings, follow-ups, and feedback. |
 | **AI Features** | Provide AI Copilot and recommendation or evaluation features available in the application. |
 
-
-## Project Structure
-SmartStartupDPI/
-├── backend/
-│   ├── app/
-│   │   ├── routers/
-│   │   ├── main.py
-│   │   ├── database.py
-│   │   ├── models.py
-│   │   └── schemas.py
-│   └── requirements.txt
-├── frontend/
-│   ├── src/
-│   └── package.json
-├── .gitignore
-└── README.md
 ## Technology
 
 - **Frontend:** React, Vite
