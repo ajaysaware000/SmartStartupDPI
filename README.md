@@ -22,12 +22,6 @@ AI-Enabled State Startup & Incubator Digital Public Infrastructure (DPI) focused
    cd frontend
    npm run dev -- --host 127.0.0.1 --port 5173
    ```
-# SmartStartupDPI
-
-**A digital platform for connecting and supporting the startup ecosystem.**
-
-SmartStartupDPI brings startup, incubator, mentor, and investor activities into one platform. It supports profiles, ecosystem connections, meeting follow-ups, feedback, tracking, and AI-assisted features.
-
 ## Platform modules
 
 | Module | Purpose |
@@ -39,6 +33,22 @@ SmartStartupDPI brings startup, incubator, mentor, and investor activities into 
 | **Connect & Tracker** | Track mentor and investor connections, meetings, follow-ups, and feedback. |
 | **AI Features** | Provide AI Copilot and recommendation or evaluation features available in the application. |
 
+
+## Project Structure
+SmartStartupDPI/
+├── backend/
+│   ├── app/
+│   │   ├── routers/
+│   │   ├── main.py
+│   │   ├── database.py
+│   │   ├── models.py
+│   │   └── schemas.py
+│   └── requirements.txt
+├── frontend/
+│   ├── src/
+│   └── package.json
+├── .gitignore
+└── README.md
 ## Technology
 
 - **Frontend:** React, Vite
