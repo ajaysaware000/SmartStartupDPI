@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 =======
 # Smart Startup Mission (SmartStartupDPI)
 
@@ -24,4 +24,3 @@ AI-Enabled State Startup & Incubator Digital Public Infrastructure (DPI) focused
    cd frontend
    npm run dev -- --host 127.0.0.1 --port 5173
    ```
->>>>>>> 5d08eae (Initial SmartStartupDPI project)
