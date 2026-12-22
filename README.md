@@ -1,5 +1,4 @@
 <<<<<<< HEAD
-# SmartStartupDPI_week1
 =======
 # Smart Startup Mission (SmartStartupDPI)
 
