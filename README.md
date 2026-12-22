@@ -1,5 +1,3 @@
-
-=======
 # Smart Startup Mission (SmartStartupDPI)
 
 AI-Enabled State Startup & Incubator Digital Public Infrastructure (DPI) focused on **Mentor Connect & Tracker**, **Investor Connect & Tracker**, **Market Connect**, **Startup Portal**, and **Mentor Dashboard Board**.
